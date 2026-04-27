@@ -35,9 +35,9 @@ This app demonstrates basic CRUD (Create, Read, Update, Delete) operations with 
 
 ## Tech Stack
 
-* **Framework**: Flutter *(atau isi sesuai yang kamu pakai)*
+* **Framework**: Flutter
 * **Database**: SQLite
-* **Language**: Dart *(atau sesuai project kamu)*
+* **Language**: Dart
 
 ---
 
